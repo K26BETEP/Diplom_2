@@ -37,3 +37,10 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+.allure/
+.idea/
+*.iml
+allure-results/
+allure-report/
+target/
